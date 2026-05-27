@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_employee_asset_admin,employee.asset.admin,model_employee_asset_allocation,employee_asset_allocation.group_asset_admin,1,1,1,1
+access_employee_asset_employee,employee.asset.employee,model_employee_asset_allocation,employee_asset_allocation.group_asset_employee,1,1,0,0
